@@ -13,7 +13,8 @@ class Command(BaseCommand):
     def handle(self, *args, **options):
         # Parse Arguments
         n = options["num"]
-        # Resident Number Verification
+
+        # Home Number Verification
         if n < 0 and self.additional_logic():
             self.stdout.write("Invalid n. Please try again.")
             return
